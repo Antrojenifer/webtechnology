@@ -1,71 +1,50 @@
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:Arial,sans-serif;
-    
-}
-
-body{
-    background:#e0da7a;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    height:100vh;
-}
-
-.profile-card{
-    width:350px;
-    background:#e70f0f;
-    padding:25px;
-    text-align:center;
-    background: #ee1d02;
-    color: white;
-    border-radius:15px;
-    box-shadow:0 10px 25px rgba(245, 241, 241, 0.2);
-}
-
-.profile-img{
-    width:140px;
-    height:140px;
-    border-radius:50%;
-    object-fit:cover;
-    border:5px solid #f4f6f7;
-    box-shadow:0 5px 15px rgba(0,0,0,.3);
-    margin-bottom:15px;
-}
-
-.social-icons{
-    margin:20px 0;
-}
-
-.social-icons a{
-    display:inline-flex;
-    justify-content:center;
-    align-items:center;
-    width:42px;
-    height:42px;
-    border-radius:50%;
-    color:#fff;
-    margin:5px;
-    text-decoration:none;
-    transition:.3s;
-}
-
-.facebook{background:#1877F2;}
-.instagram{background:#E4405F;}
-.linkedin{background:#0077B5;}
-.github{background:#333;}
-
-.social-icons a:hover{
-    transform:scale(1.2);
-}
-
-button{
-    padding:10px 25px;
-    border:none;
-    border-radius:25px;
-    background:#3498db;
-    color:white;
-    cursor:pointer;
-}
+<style>
+            /*universal solution*/
+            *{
+                font-family:Arial,sans-serif;
+            }
+             /*element selector*/
+             body
+            *{
+              
+               margin:20px;
+            }
+            h1{
+                color:darkblue;
+                text-align:center;
+            }
+            h2{
+                color:darkred;
+                background-color: lightgray;
+                padding:5px;
+            }
+            /* id selector*/
+            #about{
+                color:rgb(0, 47, 255);
+            }
+            /*class selector*/
+            .college{
+                color:green;
+                font-weight:bold;
+            }
+            /*group selector*/
+            h1,p{
+                margin-botton:10px;
+            }
+            /* descendant selector*/
+            ul li{
+                color:rgb(0, 128, 117)
+            }
+            /*child selector*/
+            ol>li{
+                color:rgb(61, 53, 170);
+            }
+            /* pseudo-class selector*/
+            li:hover{
+                color:rgb(40, 42, 148);
+            }
+            /*attribute selector*/
+            input[type="text"]{
+                border:2px solid black;
+            }
+</style>

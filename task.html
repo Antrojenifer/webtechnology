@@ -1,39 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile Card</title>
-
+    
+    <title>Interactive Profile Card</title>
+    <!-- Font Awesome for Social Media Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
     <link rel="stylesheet" href="style.css">
-
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
 
-<div class="profile-card">
+    <div class="profile-card">
+        <!-- Circular Profile Image -->
+        <img src="https://placeholder.com" alt="Profile Picture" class="profile-img">
 
-    <img src="download.jpeg" alt="Profile" class="profile-img">
+        <!-- Personal Details -->
+        <h1 class="profile-name">Alex Morgan</h1>
+        <p class="profile-domain">://alexcreates.com</p>
+        <h2 class="profile-designation">Lead UI/UX Designer</h2>
+        <p class="profile-description">
+            Crafting beautiful, user-centered digital experiences. Passionate about clean code, modern typography, and interactive web design.
+        </p>
 
-    <h2>Shinchan</h2>
-    <h4>Web Development</h4>
-    <h3>Frontend Developer</h3>
+        <!-- Interactive Social Icons -->
+        <div class="social-icons">
+            <a href="#" class="icon-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="icon-link"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="icon-link"><i class="fab fa-github"></i></a>
+        </div>
 
-    <p>
-        Passionate web developer creating responsive and modern websites using HTML, CSS and JavaScript.
-    </p>
-
-    <div class="social-icons">
-        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
-        <a href="#" class="instagram"><i class="fab fa-instagram"></i></a>
-        <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
-        <a href="#" class="github"><i class="fab fa-github"></i></a>
+        <!-- Interactive Submit/Action Button -->
+        <button type="submit" class="submit-btn">Let's Connect</button>
     </div>
-
-    <button>Submit</button>
-
-</div>
 
 </body>
 </html>
